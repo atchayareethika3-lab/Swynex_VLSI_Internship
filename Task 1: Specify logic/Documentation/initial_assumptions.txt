@@ -1,0 +1,35 @@
+
+SWYNEX VLSI - TASK 01
+Initial Assumptions
+
+1. Project type:
+   Simulated digital controller.
+
+2. Input signals:
+   reset, enable, input_a, input_b.
+
+3. Output signal:
+   expected_output.
+
+4. Input constraints:
+   All logic inputs must be binary (0 or 1).
+
+5. Reset assumption:
+   Reset is active-high.
+   When reset = 1, output = 0.
+
+6. Clock assumption:
+   No clock signal is provided in the dataset.
+   Therefore, this task is treated as a combinational logic design.
+   No sequential behaviour is assumed.
+
+7. Inferred Boolean expression:
+   Y = NOT(reset) AND enable AND input_a AND input_b
+
+8. Data handling:
+   Missing or invalid inputs will be flagged.
+   No missing values will be silently replaced.
+
+Note:
+These are project assumptions inferred from the
+provided practice dataset, not confirmed hardware specifications.
