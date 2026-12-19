@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,VALID: calculated output = 1,VALID: calculated output = 1,PASS,validate_inputs.py terminal output
+T02,Missing or empty input,INCOMPLETE: input_a is empty,INCOMPLETE: input_a is empty,PASS,validate_inputs.py terminal output
+T03,Constraint violation,INVALID: input_a must be 0 or 1,INVALID: input_a must be 0 or 1,PASS,validate_inputs.py terminal output
