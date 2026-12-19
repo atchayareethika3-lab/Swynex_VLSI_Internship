@@ -1,49 +1,33 @@
-# Swynex VLSI Internship — Task 01
-## Digital Controller: Logic Specification and Validation
+# Swynex VLSI Design Internship
 
-### 1. Project Overview
-This project implements and validates a simulated digital controller using Boolean logic.
+This repository documents my project work and technical learning during the Swynex VLSI Design Internship.
 
-### 2. Inputs and Output
-- Inputs: reset, enable, input_a, input_b
-- Output: Y
+## Internship Overview
+- Domain: VLSI Design
+- Organisation: Swynex Technologies
+- Project format: Project-Based Learning
+- Total planned tasks: 4
 
-All inputs are expected to be binary values (0 or 1).
+## Task Progress
 
-### 3. Logic Specification
-Boolean expression:
+| Task | Title | Status |
+|---|---|---|
+| Task 01 | Specify Logic | Completed |
+| Task 02 | Pending assignment | Not started |
+| Task 03 | Pending assignment | Not started |
+| Task 04 | Pending assignment | Not started |
 
-Y = NOT(reset) AND enable AND input_a AND input_b
+## Repository Structure
+Each task has a separate folder containing its implementation files, working data, validation evidence and documentation.
 
-The output becomes 1 only when reset = 0, enable = 1, input_a = 1, and input_b = 1.
-
-### 4. Design Assumptions
-- Reset is assumed to be active-high.
-- No clock, stored state, or feedback behaviour is specified in the supplied dataset.
-- A combinational implementation is used based on the supplied truth table.
-- These are assumptions inferred from the practice dataset, not confirmed hardware specifications.
-
-### 5. Tools Used
-- Visual Studio Code
+## Tools and Technologies
 - Python
-- Python CSV module
+- Visual Studio Code
 - CircuitVerse
+- Git and GitHub
 
-### 6. Verification and Validation
-- All 16 supplied input combinations were checked using Python.
-- The calculated outputs matched the supplied expected outputs.
-- Three additional synthetic tests were performed:
-  - Normal input
-  - Missing input
-  - Constraint violation
-
-### 7. Limitations
-- This is a simulated practice project, not a physical hardware implementation.
-- Timing, propagation delay, power consumption, and physical design were not evaluated.
-- The sequential behaviour of the intended controller cannot be determined from the supplied dataset.
-
-### 8. Reproducibility
-Run the following commands from the project root folder:
+## Purpose
+This repository serves as a record of my VLSI internship projects, practical implementation, verification and technical progress.
 
 `python 02_Working_Files/analyze_data.py`
 
