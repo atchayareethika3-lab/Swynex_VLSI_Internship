@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid binary inputs accepted,16 records checked; all valid,PASS,normal_input_validation.png
+T02,Missing or empty input,Missing input rejected,Missing or empty field: input_a,PASS,missing_input_validation.png
+T03,Constraint violation,Non-binary input rejected,Constraint violation in input_a: 2,PASS,constraint_validation.png
