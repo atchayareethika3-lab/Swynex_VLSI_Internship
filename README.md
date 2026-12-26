@@ -13,7 +13,7 @@ This repository documents my project work and technical learning during the Swyn
 | Task | Title | Status |
 |---|---|---|
 | Task 01 | Specify Logic | Completed |
-| Task 02 | Pending assignment | Not started |
+| Task 02 | Write Verilog | Completed |
 | Task 03 | Pending assignment | Not started |
 | Task 04 | Pending assignment | Not started |
 
